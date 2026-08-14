@@ -17,6 +17,10 @@ public class DatabaseConnection {
             if (input != null) {
                 prop.load(input);
                 url = prop.getProperty("db.url");
+                String dbHost = System.getenv("DB_HOST");
+                if (dbHost != null && !dbHost.trim().isEmpty()) {
+                    url = url.replace("localhost", dbHost.trim());
+                }
                 username = prop.getProperty("db.username");
                 password = prop.getProperty("db.password");
                 Class.forName("com.mysql.cj.jdbc.Driver");
