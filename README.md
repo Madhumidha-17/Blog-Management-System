@@ -1,16 +1,47 @@
-# React + Vite
+# Blogify - Premium Blog Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Blogify is a responsive, feature-rich Blog Management System built with **React**, **Vite**, and **Vanilla CSS**. It is configured to deploy automatically via **GitHub Actions** to **GitHub Pages**.
 
-Currently, two official plugins are available:
+## 🚀 Live Link
+You can view the live deployed application here:
+[https://madhumidha-17.github.io/Blog-Management-System/](https://madhumidha-17.github.io/Blog-Management-System/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
+1. **Elegant Feed / Home**: Dynamic grid feed of articles with responsive HSL custom colors, theme switches (Light/Dark mode), live search bar, and filter buttons for category navigation.
+2. **Featured Post Section**: Highlighted banner block for top articles with auto-calculated reading times and detailed metadata card.
+3. **Admin Dashboard**: Visual metric status boxes (Total views, posts, comments) with a management list showing status tags, and action controls to Edit or Delete posts.
+4. **Interactive Blog Reader**: Reading viewport with styled markdown paragraphs, code blocks, lists, and a LocalStorage-synchronized commenting drawer.
+5. **Post Creator/Editor**: Form wizard containing validation rules, visual banner presets, and custom publishing states (Draft/Published).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## 🛠️ Technology Stack
+* **Vite** (Next-generation frontend tooling)
+* **React** (Component rendering architecture)
+* **Vanilla CSS** (Custom HSL theme tokens & layout stylesheets)
+* **GitHub Actions** (CI/CD integration for automated publishing)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 💻 Local Development
+
+To run this project locally:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Madhumidha-17/Blog-Management-System.git
+   ```
+2. Navigate into the folder:
+   ```bash
+   cd Blog-Management-System
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
